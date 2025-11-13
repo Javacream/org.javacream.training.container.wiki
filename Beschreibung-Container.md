@@ -32,7 +32,7 @@ In diesem Seminar wird das grundlegende technische Verständnis der Container-Te
 
 ## Das Dockerfile
 * Der Dockerfile Befehlssatz
-* Detaillierte Arbeistsweise des Build-Prozesses
+* Detaillierte Arbeitsweise des Build-Prozesses
 * Tags
 * Ablage in einer Image Registry (Docker Hub, Nexus)
 * Best Practices
