@@ -13,7 +13,7 @@ Dieses Seminar fokussiert auf den Bereich der Software-Entwicklung, in denen Con
 * Projekterfahrung in einer Programmiersprache wie Java, C#, Python... sind notwendig
 # Trainingsprogramm
 ## Docker-Grundlagen
-* Images und Containern
+* Images und Container
 * Das Container Netzwerk
 * Persisitierung von Daten in Host Mounts und Volumes
 * Konfiguration von Containern mit docker compose
