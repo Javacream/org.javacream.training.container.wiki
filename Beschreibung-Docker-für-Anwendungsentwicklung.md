@@ -5,7 +5,7 @@ Container-Technologien wie Docker sind aus modernen Softwarearchitekturen nicht 
 Dieses Seminar fokussiert auf den Bereich der Software-Entwicklung, in denen Container allgegenwärtig sind: Während der Implementierung werden Development-Container verwendet, der automatisierte Build-Prozess wird in Build-Containern ausgeführt. Umgebungen für Entwicklung und Test werden durch eine Konfiguration von zusammengehörigen Containern bereitgestellt. Und schließlich wird die fertiggestellte Anwendung als Image bereitgestellt, um orchestriert in der Cloud betrieben zu werden.
 
 # Zielgruppe
-* Anwendungsentwickler:innen, die Docker-Images für Anwendungen erstellen möchten
+* Anwendungsentwickler:innen, die Images für Anwendungen erstellen möchten
 * Architekt:innen sowie System-Architekt:innen, die in modernen System-Architekturen mit Docker arbeiten
 
 # Voraussetzungen
